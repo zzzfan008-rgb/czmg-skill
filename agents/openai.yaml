@@ -1,0 +1,7 @@
+interface:
+  display_name: "CZMG 阶段交付总管"
+  short_description: "自动识别项目阶段，执行交付诊断并将调整建议回写主方案"
+  default_prompt: "使用 $czmg 自动识别当前项目和阶段，执行阶段交付治理、诊断与方案回写。"
+
+policy:
+  allow_implicit_invocation: false
